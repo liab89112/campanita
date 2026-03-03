@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Un regalo para Ashley</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+
+<body>
+
+  <!-- PANTALLA INICIAL -->
+  <section id="welcome" class="center">
+    <h1>Hello there</h1>
+    <p>¿Quieres abrir tu regalo?</p>
+    <button onclick="openGift()">ABRIR REGALO 🎁</button>
+  </section>
+
+  <!-- SECCIÓN CARTA -->
+  <section id="letterSection" class="hidden">
+    
+    <div class="envelope" onclick="openLetter()">
+      <div class="flap"></div>
+    </div>
+
+    <div class="letter">
+      <div id="typingText"></div>
+      <div id="finalMessage">✨ Gracias por abrir tu regalo ✨</div>
+    </div>
+
+  </section>
+
+  <!-- SONIDOS -->
+  <audio id="openSound"
+    src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4c2f6a6c9f.mp3">
+  </audio>
+
+  <audio id="music" loop
+    src="https://cdn.pixabay.com/download/audio/2022/10/30/audio_946c3a4c1c.mp3">
+  </audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
